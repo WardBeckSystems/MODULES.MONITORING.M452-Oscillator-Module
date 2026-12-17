@@ -16,6 +16,8 @@ Ward-Beck Systems M452, 1971|4. Wiki page: [M452 on WBSps.ca](https://wardbecksy
 
 **On the WBSps forum (2006|39 - 2014|47):** [8 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [11 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1974 - M452 - Oscillator Module.pdf](MANUALS/1974%20-%20M452%20-%20Oscillator%20Module.pdf) page 5 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
